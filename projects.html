@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efe5">
+  <title>我的作品 | 明宗江 · 个人主页</title>
+  <meta name="description" content="明宗江的作品：个人网站的设计与实现，以及高数诊所 · 大一高等数学纠错与错题本（可直接打开）。任务、方法、本人贡献、成果与截图证据。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="明宗江个人主页首页">
+        <span class="brand-mark" aria-hidden="true">明</span>
+        <span class="brand-text">
+          <span class="brand-name">明宗江</span>
+          <span class="brand-sub">MING ZONGJIANG · 个人主页</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html" aria-current="page">我的作品</a>
+        <a href="contact.html">联系我</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>我的作品 · PROJECTS</p>
+        <h1 class="page-title">把学过的东西，<br><em>做成看得见的结果。</em></h1>
+        <p class="page-lead">这里放我做过的东西：一个是这学期从零搭起来的个人网站，一个是帮自己复习高数的「高数诊所」。点开就能用。</p>
+      </div>
+    </section>
+
+    <!-- ===== 代表作 ===== -->
+    <section class="section section-tight" aria-labelledby="work-title">
+      <div class="wrap">
+        <article class="project" id="site-work">
+          <header class="project-head">
+            <div>
+              <p class="project-label">代表作 01 · 个人创作</p>
+              <h2 class="project-title" id="work-title">个人网站的设计与实现</h2>
+            </div>
+            <ul class="tags" aria-label="作品关键词">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Grid / Flex</li>
+              <li>响应式</li>
+            </ul>
+          </header>
+
+          <div class="project-grid">
+            <figure class="project-shot">
+              <img src="assets/img/project-home.png" alt="个人网站首页的桌面端截图：顶部是导航，左侧写着“你好，我是明宗江”，右侧是深色人像卡片" width="1280" height="800">
+              <figcaption>图 1　网站首页，桌面端，1280px 宽（本地预览截图）。<a href="assets/img/project-home.png" target="_blank" rel="noopener">查看原图 ↗</a></figcaption>
+            </figure>
+
+            <div class="project-info">
+              <p class="project-lead">把大学以来的学习信息收进四个页面：一个能让老师、同学快速认识我的线上空间。</p>
+              <dl class="project-facts">
+                <div>
+                  <dt>任务与目标</dt>
+                  <dd>为《Python程序设计》期末大作业搭建一个个人网站。面向同学和老师，用四个页面讲清楚三件事：我是谁、我学过什么、我做过什么，并留下联系方式。</dd>
+                </div>
+                <div>
+                  <dt>完成方法</dt>
+                  <dd>先规划四页各自承担的内容，再写语义化的 HTML 结构；用一份共享的 style.css 统一颜色、字体、间距和导航。布局用 Grid 与 Flex，字号用 clamp() 跟着屏幕缩放，最后在 1440px 和 375px 两种宽度下逐页检查。</dd>
+                </div>
+                <div>
+                  <dt>本人贡献</dt>
+                  <dd>确定网站的内容结构与个人资料，撰写并核对页面文案，检查四页导航、链接与手机显示。页面代码在 AI 编程工具辅助下完成，本人参与需求提出、内容确认与逐页验收。</dd>
+                </div>
+                <div>
+                  <dt>实际成果</dt>
+                  <dd>完成首页、关于我、我的作品、联系我四个页面；四页可以通过导航互达，当前页有明确标识；375px 宽下没有横向滚动，图片按比例显示。</dd>
+                </div>
+                <div>
+                  <dt>成果证据</dt>
+                  <dd>图 1 是桌面端首页截图，图 2 是 375px 宽的手机截图；点击顶部导航的“首页”即可从本地直接打开整站。</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project-clinic" id="clinic-work">
+          <header class="project-head">
+            <div>
+              <p class="project-label">作品 02 · 学习工具 · 可直接打开</p>
+              <h2 class="project-title" id="clinic-title">高数诊所 · 大一高等数学纠错与错题本</h2>
+            </div>
+            <ul class="tags" aria-label="作品关键词">
+              <li>高等数学</li>
+              <li>错题本</li>
+              <li>符号计算</li>
+              <li>localStorage</li>
+            </ul>
+          </header>
+
+          <div class="project-grid">
+            <div class="clinic-shots">
+              <figure class="project-shot">
+                <a href="gaoshu-clinic.html" aria-label="打开高数诊所">
+                  <img src="assets/img/gaoshu-clinic-home.png" alt="高数诊所首页截图：左侧是导航栏，右侧是“一次做错，换三次记住”的首页与各章掌握度" width="1440" height="900">
+                </a>
+                <figcaption>图 3　高数诊所首页（1440px 宽，本地运行截图）。</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <a href="gaoshu-clinic.html" aria-label="打开高数诊所">
+                  <img src="assets/img/gaoshu-clinic-practice.png" alt="高数诊所的练习作答页截图：一道关于二阶导数判别法的选择题，公式已渲染，下面有四个选项和提交按钮" width="1440" height="900" loading="lazy">
+                </a>
+                <figcaption>图 4　练习作答页：选好范围后逐题作答，公式由本地 KaTeX 渲染。</figcaption>
+              </figure>
+            </div>
+
+            <div class="project-info">
+              <p class="project-lead">把“做错的题”变成下一次做对的依据：选章节练习、自评归档、错因诊断、知识点速查，都收在一个单页网页里。</p>
+              <dl class="project-facts">
+                <div>
+                  <dt>任务与目标</dt>
+                  <dd>面向大一高等数学复习：解决“错了不知道错在哪、错题记了不复习”的问题，做一个打开浏览器就能用的错题诊断与专项练习工具。</dd>
+                </div>
+                <div>
+                  <dt>核心功能</dt>
+                  <dd>6 章 59 道题，可按章节、难度和题量组卷；作答后自动判定并展示解析，支持自评后归档到错题本；还有知识点速查、错因诊断、学习数据与 JSON 导出。</dd>
+                </div>
+                <div>
+                  <dt>实现方式</dt>
+                  <dd>单个 HTML 文件内嵌 CSS 与 JavaScript：内置数学表达式解析和数值等价判定，11 条错因规则库覆盖常见易错点；学习记录保存在浏览器 localStorage 中，公式用本地化的 KaTeX 渲染。</dd>
+                </div>
+                <div>
+                  <dt>本人贡献</dt>
+                  <dd>梳理错题复习的场景与功能清单，完成题目试做、页面检查和手机宽度验收。页面代码在 AI 编程工具辅助下生成，本人参与需求确认与测试。</dd>
+                </div>
+                <div>
+                  <dt>成果证据</dt>
+                  <dd>图 3 是首页截图，图 4 是练习页截图；点击截图或下方按钮，就能直接打开整个应用。</dd>
+                </div>
+              </dl>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="gaoshu-clinic.html">打开高数诊所 <span aria-hidden="true">→</span></a>
+                <span class="project-action-note">点击直接打开 · 无需安装</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 过程记录 ===== -->
+    <section class="section section-alt" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">02 / Process notes</p>
+            <h2 id="process-title">过程里的两处取舍</h2>
+          </div>
+          <p class="section-side">简洁不等于随便。下面两处，是为了让手机上也同样好读。</p>
+        </div>
+
+        <div class="change-grid">
+          <article class="change">
+            <span class="change-no">取舍 01 / 导航</span>
+            <h3>四个导航，窄屏时不硬挤一行</h3>
+            <p>四个导航项如果硬塞进 375px 的一行，字会变小，能点中的地方也会变窄。最后给窄屏单独设置四列等宽的导航，每项都有足够的点击区域，当前页仍用深色底标出。</p>
+            <p class="change-result"><strong>复测｜</strong>375px 宽下四个入口都可以点，当前页清楚可辨。</p>
+          </article>
+
+          <article class="change">
+            <span class="change-no">取舍 02 / 大标题</span>
+            <h3>标题字号跟着屏幕走，避免只掉一个字</h3>
+            <p>一级标题在手机上容易在句尾只剩一个字单独换行。我用 clamp() 让字号随屏幕宽度缩小，并让第二行的强调句单独成行；正文和说明文字保持 16px 左右，方便阅读。</p>
+            <p class="change-result"><strong>复测｜</strong>375px 宽下标题完整换行，正文不被遮挡。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 源码拆解 ===== -->
+    <section class="section" aria-labelledby="impl-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">03 / Under the hood</p>
+            <h2 id="impl-title">从源码看，它是怎么实现的</h2>
+          </div>
+          <p class="section-side">三段真实代码，对应报告“网站设计与实现”里要说明的三件事。</p>
+        </div>
+
+        <div class="impl-list">
+          <article class="impl">
+            <div class="impl-copy">
+              <p class="impl-no">01 / 页面导航</p>
+              <h3>同层的四页，用相对路径串起来</h3>
+              <p>四个 HTML 文件放在同一层。每页都保留完整的四项导航，只在当前页的链接上加 <code>aria-current="page"</code>，再用 CSS 把它变成深色底。</p>
+            </div>
+            <pre class="code" tabindex="0" aria-label="页面导航的 HTML 代码片段"><code>&lt;nav class="site-nav" aria-label="主导航"&gt;
+  &lt;a href="index.html"&gt;首页&lt;/a&gt;
+  &lt;a href="about.html"&gt;关于我&lt;/a&gt;
+  &lt;a href="projects.html"&gt;我的作品&lt;/a&gt;
+  &lt;a href="contact.html" aria-current="page"&gt;联系我&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+          </article>
+
+          <article class="impl">
+            <div class="impl-copy">
+              <p class="impl-no">02 / 共享样式</p>
+              <h3>一份 style.css，四个页面共用</h3>
+              <p>四个页面都只引用同一份 <code>assets/style.css</code>。颜色集中写在文件开头的 <code>:root</code> 变量里，改一处，全站统一；字体、间距和页脚也从这里来。</p>
+            </div>
+            <pre class="code" tabindex="0" aria-label="共享样式的 CSS 代码片段"><code>&lt;link rel="stylesheet" href="assets/style.css"&gt;
+
+:root {
+  --paper: #f3efe5;
+  --ink: #152632;
+  --accent: #d95223;
+}
+.site-nav a[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper-2);
+}</code></pre>
+          </article>
+
+          <article class="impl">
+            <div class="impl-copy">
+              <p class="impl-no">03 / 图片展示</p>
+              <h3>宽高、alt 和比例，一个都不少</h3>
+              <p>图片都放在 <code>assets/img</code> 目录，写上 <code>width</code>、<code>height</code> 和 <code>alt</code>；再用 <code>object-fit: cover</code> 放进固定比例的画框，换照片时也不会被拉变形。</p>
+            </div>
+            <pre class="code" tabindex="0" aria-label="图片展示的 HTML 与 CSS 代码片段"><code>&lt;img src="assets/img/portrait.jpg"
+     alt="明宗江的个人照片：短发、穿棕色圆领上衣，正面看向镜头"
+     width="413" height="579"&gt;
+
+.portrait img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}</code></pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 自查 ===== -->
+    <section class="section section-alt" aria-labelledby="check-title">
+      <div class="wrap">
+        <div class="check-block">
+          <figure class="phone-shot">
+            <img src="assets/img/project-home-mobile.png" alt="个人网站首页在 375 像素宽手机屏幕下的截图：标题、简介、按钮与照片从上到下排列" width="375" height="812" loading="lazy">
+            <figcaption>图 2　首页 · 375px 宽 <a href="assets/img/project-home-mobile.png" target="_blank" rel="noopener">原图 ↗</a></figcaption>
+          </figure>
+          <div>
+            <p class="kicker">04 / Self check</p>
+            <h2 id="check-title">在两种宽度下，把四页都走一遍</h2>
+            <ul class="check-list">
+              <li>四页导航互链，从任意一页都能到达其余三页</li>
+              <li>当前页在导航中有深色底标出</li>
+              <li>所有图片都有 alt 文字，并按比例显示</li>
+              <li>375px 宽下没有横向滚动，正文不被遮挡</li>
+              <li>双击 index.html 即可在本地浏览</li>
+            </ul>
+            <a class="btn btn-primary" href="index.html">打开网站首页 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div>
+        <p class="footer-name">明宗江 <span>MING ZONGJIANG</span></p>
+        <p class="footer-desc">昆明理工大学 · 信息工程与自动化学院 · 通信工程 · 通卓261班</p>
+      </div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html">我的作品</a>
+        <a href="contact.html">联系我</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 明宗江 · 个人主页</p>
+      <p>《Python程序设计》期末大作业 · 我的大学生活与专业成长</p>
+      <a class="to-top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
